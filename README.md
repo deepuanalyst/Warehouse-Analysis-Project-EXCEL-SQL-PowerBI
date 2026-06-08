@@ -11,22 +11,20 @@ Transforming raw warehouse data into actionable business insights through data a
 </div>
 
 ---
+## 🖥️Dashboard Preview
 
-# 📸 Dashboard Preview
-
-## 🖥️ Business Performance Dashboard
 
 <p align="center">
-  <img src="ImgDashboard.png" alt="Dashboard" width="100%">
+  <img src="ImgReport.png" alt="Detailed Business Report" width="100%">
 </p>
 
 ---
 
 ## 📋 Detailed Business Report
-
 <p align="center">
-  <img src="ImgReport.png" alt="Detailed Business Report" width="100%">
+  <img src="ImgDashboard.png" alt="Dashboard" width="100%">
 </p>
+
 
 ---
 
@@ -161,23 +159,6 @@ Customers aged **50–64 contributed 48.4% of total sales**, making them the mos
 
 # 📁 Repository Structure
 
-```text
-Warehouse-Analytics/
-│
-├── SQL/
-│   ├── Change Over Time.sql
-│   ├── Cumulative Analysis.sql
-│   └── Data Segmentation.sql
-│
-├── Power BI/
-│   └── DashboardWarehouse.pbix
-│
-├── Images/
-│   ├── Dashboard.png
-│   └── Report.png
-│
-└── README.md
-```
 
 ---
 
