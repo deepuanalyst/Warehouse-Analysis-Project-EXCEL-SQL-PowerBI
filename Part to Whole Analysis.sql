@@ -1,0 +1,25 @@
+--Which categories contribute the most to overall sales?
+
+WITH category_sales
+AS
+(
+SELECT
+category,
+SUM(sales_amount) AS total_sales
+FROM fact_sales f LEFT JOIN
+dim_products p
+ON p.product_key = f.product_key
+GROUP BY category
+)
+
+SELECT
+category,
+total_sales,
+SUM(total_sales) OVER () AS overall_sales,
+CONCAT(ROUND((CAST(total_sales AS float) / SUM(total_sales) OVER () * 100),2),'%') AS perc_sales
+FROM category_sales
+ORDER BY total_sales DESC
+
+--Here Bikes category dominating the buisseness that is 96.46%
+--Accessories = 2.39%
+--Clothing = 1.16%
